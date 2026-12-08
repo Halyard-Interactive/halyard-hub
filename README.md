@@ -10,8 +10,8 @@ Halyard Hub is an app for the Nintendo 3DS and 2DS. It installs Halyard Interact
 
 <p align="center">
   <img src="images/games.webp" alt="The three apps as cards. Sizzle & Fizz is chosen, version 0.9.1 is ready, and the big button says Update" width="32%">
-  <img src="images/updating.webp" alt="An update on its way: 18 of 37 MB, with the four steps listed below" width="32%">
-  <img src="images/you.webp" alt="Somebody's page: 57 of 108 achievements, how far they are in each app, and a button to save to the cloud" width="32%">
+  <img src="images/trophies.webp" alt="Sizzle & Fizz's trophies in a case. The silver chef's hat is chosen: Lunch rush, serve 100 customers" width="32%">
+  <img src="images/scores.webp" alt="A winners' podium with a gold, a silver and a bronze burger tower on it, and somebody's own best: 27 layers" width="32%">
 </p>
 
 ## Install
@@ -26,7 +26,7 @@ You need a 3DS or 2DS with [custom firmware](https://3ds.hacks.guide) and [FBI](
 
 The code always installs the newest version. Without a camera, copy [HalyardHub.cia](https://github.com/Halyard-Interactive/halyard-hub/releases/latest/download/HalyardHub.cia) to the SD card and install it from FBI's SD menu.
 
-Version 0.1.0 is the first one. So far it has been tested in an emulator, and tests on real consoles are just starting.
+The hub is new. So far it has been tested in an emulator, and tests on real consoles are just starting.
 
 ## The games and apps
 
@@ -40,24 +40,35 @@ You can also install each of them from its own page. They update themselves too,
 
 ## Updates
 
+<img src="images/updating.webp" alt="An update on its way, with the four steps listed below it" width="32%" align="right">
+
 When the hub starts, it looks for new versions and tells you what changed. It only installs one when you press Update.
 
 An update first downloads the whole new version and checks it. Then it deletes the old version and installs the new one, so that the HOME Menu shows the new icon. The app may end up in a different spot on the HOME Menu. Your saved games are in a separate folder on the SD card, and the hub leaves them alone.
 
 If the Wi-Fi drops, the download carries on from where it stopped. If the battery dies halfway through an install, open the hub again and it finishes the job.
 
-## Accounts
+## Achievements, statistics and scores
 
 <p align="center">
-  <img src="images/app-page.webp" alt="The page of Sizzle & Fizz: people served, stars, perfect burgers and other numbers, with buttons to update, play and remove it" width="32%">
-  <img src="images/achievements.webp" alt="A list of achievements. The one that is chosen needs a burger tower of 30, and 27 are done" width="32%">
+  <img src="images/app-page.webp" alt="The page of Sizzle & Fizz: people served, stars, perfect burgers and the tallest tower, each with a picture, and the trophies won" width="32%">
+  <img src="images/statistics.webp" alt="Sizzle & Fizz's statistics. Stars is chosen: 48, and the next trophy needs 80" width="32%">
+  <img src="images/pieces.webp" alt="The pieces from Deeds & Dice. The owl is chosen, and the ones still locked are only shapes" width="32%">
 </p>
 
-You can see your statistics and achievements without an account. With one, the hub also copies them and your saved games to our server, so you can carry on if the console breaks or you get another one. If you've played on two consoles, the hub asks which saved game to keep.
+What you win in an app looks the same in the hub: the trophies from Sizzle & Fizz, the pieces, dice and boards from Deeds & Dice, and the film reels from Popcorn & Play. Each statistic shows the next achievement it counts towards. You don't need an account for any of this.
+
+Scores shows your own bests. The leaderboards themselves aren't open yet. They will only take scores that our own software has checked.
+
+Deeds & Dice's list already includes what comes with its version 0.5.
+
+## Accounts
+
+<img src="images/you.webp" alt="Somebody's page: 57 of 108 achievements, a shelf with some of them, and a button to save to the cloud" width="32%" align="right">
+
+With an account, the hub copies your statistics, achievements and saved games to our server, so you can carry on if the console breaks or you get another one. If you've played on two consoles, the hub asks which saved game to keep.
 
 An account is a username and a password. We don't ask for an email address, so we can't send you a new password. The hub shows you a recovery code once, when you sign up. Write it down, because it's the only way back in if you forget your password.
-
-The leaderboards aren't open yet. They will only take scores that our own software has checked.
 
 ## Buttons
 
@@ -67,7 +78,7 @@ Everything works with the buttons or the touch screen. A chooses, B goes back, a
 
 3DS, 3DS XL, 2DS, New 3DS, New 3DS XL and New 2DS XL. The 3D slider works on the models that have one.
 
-The hub takes up about 6 MB. To install an app, you need about twice its size free on the SD card, plus 16 MB. The hub tells you if there isn't enough room.
+The hub takes up about 7 MB. To install an app, you need about twice its size free on the SD card, plus 16 MB. The hub tells you if there isn't enough room.
 
 ## What it uses the internet for
 
