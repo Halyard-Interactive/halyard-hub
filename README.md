@@ -8,9 +8,9 @@ With an account, it will also show your statistics and achievements, keep your s
 
 | | What it is | Runs on |
 |---|---|---|
-| [Deeds & Dice](https://github.com/ShadowsDistant/deeds-and-dice) | A property board game for up to four people | Every 3DS and 2DS |
-| [Sizzle & Fizz](https://github.com/ShadowsDistant/sizzle-and-fizz) | A cooking game | Every 3DS and 2DS |
-| [Popcorn & Play](https://github.com/ShadowsDistant/popcorn-and-play) | YouTube, with a small program on your Windows PC | New 3DS and New 2DS |
+| [Deeds & Dice](https://github.com/Halyard-Interactive/deeds-and-dice) | A property board game for up to four people | Every 3DS and 2DS |
+| [Sizzle & Fizz](https://github.com/Halyard-Interactive/sizzle-and-fizz) | A cooking game | Every 3DS and 2DS |
+| [Popcorn & Play](https://github.com/Halyard-Interactive/popcorn-and-play) | YouTube, with a small program on your Windows PC | New 3DS and New 2DS |
 
 Each of them can be installed from its own page today.
 
