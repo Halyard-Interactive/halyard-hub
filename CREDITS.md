@@ -12,7 +12,7 @@ The menu sounds come from Sizzle & Fizz, which uses CC0 recordings from freesoun
 
 ## Pictures
 
-The logo, the flag and the harbor were modeled and rendered in Blender, with two surfaces (Rough Linen and Natural Walnut Veneer) and a studio light from [Poly Haven](https://polyhaven.com), all CC0 1.0. The pictures of the apps, and of everything that can be won in them, are their own.
+The logo, the flag, the harbor, the shelf and the hub's own things on it were modeled and rendered in Blender, with three surfaces (Rough Linen, Natural Walnut Veneer and Leather Red 02) and a studio light from [Poly Haven](https://polyhaven.com), all CC0 1.0. The pictures of the apps, and of everything that can be won in them, are their own.
 
 ## Font
 

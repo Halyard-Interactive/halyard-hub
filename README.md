@@ -10,8 +10,8 @@ Halyard Hub is an app for the Nintendo 3DS and 2DS. It installs Halyard Interact
 
 <p align="center">
   <img src="images/games.webp" alt="The three apps as cards. Sizzle & Fizz is chosen, version 0.9.1 is ready, and the big button says Update" width="32%">
-  <img src="images/trophies.webp" alt="Sizzle & Fizz's trophies in a case. The silver chef's hat is chosen: Lunch rush, serve 100 customers" width="32%">
-  <img src="images/scores.webp" alt="A winners' podium with a gold, a silver and a bronze burger tower on it, and somebody's own best: 27 layers" width="32%">
+  <img src="images/stats.webp" alt="All games in the last 7 days: 12 hours 36 minutes, 26 times, and a bar for each day in the colors of the three apps" width="32%">
+  <img src="images/trophies.webp" alt="A silver chef's hat on a wooden shelf: Lunch rush, serve 100 customers. Below it, Sizzle & Fizz's trophies in a case" width="32%">
 </p>
 
 ## Install
@@ -48,31 +48,31 @@ An update first downloads the whole new version and checks it. Then it deletes t
 
 If the Wi-Fi drops, the download carries on from where it stopped. If the battery dies halfway through an install, open the hub again and it finishes the job.
 
-## Achievements, statistics and scores
+## Playtime, records and achievements
 
 <p align="center">
-  <img src="images/app-page.webp" alt="The page of Sizzle & Fizz: people served, stars, perfect burgers and the tallest tower, each with a picture, and the trophies won" width="32%">
-  <img src="images/statistics.webp" alt="Sizzle & Fizz's statistics. Stars is chosen: 48, and the next trophy needs 80" width="32%">
+  <img src="images/longest.webp" alt="An hourglass on the shelf. The longest session of Sizzle & Fizz: 1 hour 8 minutes, on October 28" width="32%">
+  <img src="images/app-page.webp" alt="The page of Sizzle & Fizz: time played in the last 7 days, people served, stars, and five trophies on a shelf" width="32%">
   <img src="images/pieces.webp" alt="The pieces from Deeds & Dice. The owl is chosen, and the ones still locked are only shapes" width="32%">
 </p>
 
-What you win in an app looks the same in the hub: the trophies from Sizzle & Fizz, the pieces, dice and boards from Deeds & Dice, and the film reels from Popcorn & Play. Each statistic shows the next achievement it counts towards. You don't need an account for any of this.
+Stats shows how long and how often you played in the last 7 days, the last 30 days and in all, for each app or all of them together. It also has your longest session, your days in a row, and your records and totals from each app. The 3DS keeps its own log of when apps are opened and closed, and the hub reads the times from there. That means it can show days from before you installed it.
 
-Scores shows your own bests. The leaderboards themselves aren't open yet. They will only take scores that our own software has checked.
+What you win in an app looks the same in the hub: the trophies from Sizzle & Fizz, the pieces, dice and boards from Deeds & Dice, and the film reels from Popcorn & Play. You don't need an account for any of this.
 
-Deeds & Dice's list already includes what comes with its version 0.5.
+There are no leaderboards yet. When they open, they will only take scores that our own software has checked.
 
 ## Accounts
 
-<img src="images/you.webp" alt="Somebody's page: 57 of 108 achievements, a shelf with some of them, and a button to save to the cloud" width="32%" align="right">
+<img src="images/you.webp" alt="Somebody's page: 57 of 108 achievements, a shelf with some of them, and the buttons Save now and Account" width="32%" align="right">
 
-With an account, the hub copies your statistics, achievements and saved games to our server, so you can carry on if the console breaks or you get another one. If you've played on two consoles, the hub asks which saved game to keep.
+With an account, the hub copies your statistics, achievements and saved games to our server, so you can carry on if the console breaks or you get another one. If you've played on two consoles, the hub asks which saved game to keep. The cloud keeps the last six saved games of each app, and you can go back to any of them under Account.
 
 An account is a username and a password. We don't ask for an email address, so we can't send you a new password. The hub shows you a recovery code once, when you sign up. Write it down, because it's the only way back in if you forget your password.
 
 ## Buttons
 
-Everything works with the buttons or the touch screen. A chooses, B goes back, and L and R switch between Games, Scores, You and Settings.
+Everything works with the buttons or the touch screen. A chooses, B goes back, and L and R switch between Games, Stats, You and Settings. On the Stats page, left and right on the D-pad switch between the apps.
 
 ## Which consoles
 
@@ -86,7 +86,7 @@ New versions and their notes come from GitHub, which sees your console's interne
 
 Our server is only used if you make an account. It stores your username, your password in a form nobody can read, your statistics, achievements and time played, the last six saved games of each app, which version of each app you have, and a made-up name for each console. Nobody else can see your saved games. Leaderboards will show the usernames of the people who take part.
 
-The hub never sends your real name, your location, what you watch in Popcorn & Play, your photos, or the names of people you've met in the games. You can delete your account, and everything stored with it, in Settings under Account.
+The hub never sends your real name, your location, what you watch in Popcorn & Play, your photos, or the names of people you've met in the games. The console's log also lists other games. The hub skips those entries and doesn't keep or send them. You can delete your account, and everything stored with it, in Settings under Account.
 
 ## If something doesn't work
 
